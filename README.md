@@ -38,3 +38,5 @@ More resources
 * [Acquia CLI Dockerfile on which this project was based](https://github.com/acquia/cli/blob/main/Dockerfile)
 * [This project on the Docker hub](https://hub.docker.com/r/dcycle/acquia-cli/)
 * [This project on GitHub](https://github.com/dcycle/docker-acquia-cli)
+
+This is a random string to trigger rebuilding: D3719779-9F3C-4850-AE35-FC67E39B4C5B
